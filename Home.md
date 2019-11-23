@@ -1,5 +1,5 @@
 # Introduction to OpenLAMIS struts!
-LAMIS stands for "Lafiya Management Information Systems". LAMIS is web based client level electronic medical records (EMR) system for managing ART program data across facilities. It was designed to increase the efficiency of HIV care delivery in supported-sites providing ART services. It collects routine client-level service data from HIV service delivery points including the ART clinic, pharmacy, and laboratory. 
+LAMIS stands for "Lafiya Management Information Systems". LAMIS is an open-source web based client level electronic medical records (EMR) system for managing ART program data across facilities. It was designed to increase the efficiency of HIV care delivery in supported-sites providing ART services. It collects routine client-level service data from HIV service delivery points including the ART clinic, pharmacy, and laboratory. 
 
 ***
 ## OpenLAMIS Struts Architecture
